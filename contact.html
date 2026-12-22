@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>North Star Bakery | Contact</title>
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="North Star Bakery logo">
+    <p>North Star Bakery</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <h1>Contact Us</h1>
+
+    <section>
+      <h2>Inquiry and Pre-Order Request</h2>
+      <form>
+        <fieldset>
+          <legend>What can we help you with?</legend>
+          <input type="radio" id="type-order" name="request-type" value="order" required>
+          <label for="type-order">Pre-order</label>
+          <input type="radio" id="type-inquiry" name="request-type" value="inquiry">
+          <label for="type-inquiry">Inquiry</label>
+        </fieldset>
+
+        <p>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </p>
+
+        <p>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+          <label for="phone">Phone (optional)</label>
+          <input type="tel" id="phone" name="phone">
+        </p>
+
+        <p>
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" rows="5"></textarea>
+        </p>
+
+        <button type="submit">Send request</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>Location</h2>
+      <p>[ADDRESS GOES HERE]</p>
+    </section>
+
+    <section>
+      <h2>Hours of Operation</h2>
+      <ul>
+        <li>Monday to Friday: 8:00 AM to 5:30 PM</li>
+        <li>Closed weekends</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 North Star Bakery</p>
+  </footer>
+</body>
+</html>
